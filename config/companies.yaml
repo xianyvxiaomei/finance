@@ -1,0 +1,42 @@
+companies:
+  byd:
+    company_name: 比亚迪
+    stock_code: "002594"
+    exchange: sz
+    raw_data_dir: data/raw/byd
+    output_dir: outputs/figures/byd
+
+  gree:
+    company_name: 格力
+    stock_code: "000651"
+    exchange: sz
+    raw_data_dir: data/raw/gree
+    output_dir: outputs/figures/gree
+
+  midea:
+    company_name: 美的
+    stock_code: "000333"
+    exchange: sz
+    raw_data_dir: data/raw/midea
+    output_dir: outputs/figures/midea
+  
+  catl:
+    company_name: 宁德时代
+    stock_code: "300750"
+    exchange: sz
+    raw_data_dir: data/raw/catl
+    output_dir: outputs/figures/catl
+
+  amec:
+    company_name: 中微半导体设备
+    stock_code: "688012"
+    exchange: sh
+    raw_data_dir: data/raw/amec
+    output_dir: outputs/figures/amec
+
+  muyuan:
+    company_name: 牧原股份
+    stock_code: "002714"
+    exchange: sz
+    raw_data_dir: data/raw/muyuan
+    output_dir: outputs/figures/muyuan

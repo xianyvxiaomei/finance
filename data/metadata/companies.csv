@@ -1,0 +1,4 @@
+company_code,company_name,stock_code,exchange,financial_file,cashflow_file,income_file,balance_file
+byd,比亚迪,2594,sz,data/raw/byd/main.xlsx,data/raw/byd/cashflow.xlsx,data/raw/byd/income.xlsx,data/raw/byd/balance.xlsx
+midea,美的集团,333,sz,data/raw/midea/main.xlsx,data/raw/midea/cashflow.xlsx,data/raw/midea/income.xlsx,data/raw/midea/balance.xlsx
+catl,宁德时代,300750,sz,data/raw/catl/main.xlsx,data/raw/catl/cashflow.xlsx,data/raw/catl/income.xlsx,data/raw/catl/balance.xlsx
